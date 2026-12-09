@@ -1,0 +1,7 @@
+﻿case,operation,threshold_otsu,mean_before,mean_after,std_before,std_after,entropy_before,entropy_after,psnr_db,observation
+Ảnh màu tương phản thấp,Kéo giãn histogram,,79.75,113.625,3.992179855667828,74.6038495990656,3.0,3.0,10.252746426008594,Kéo dải độ sáng hẹp rộng hơn; kiểm tra sự thay đổi của histogram và màu.
+Ảnh màu độ sáng cao,Cân bằng histogram,,209.25,127.375,10.316855140981675,80.7541601095572,3.0,3.0,7.461630422199174,Histogram độ sáng ban đầu tập trung vùng cao; cân bằng lại phân bố sáng.
+Ảnh màu độ sáng thấp,"CLAHE (clip=2, tile=8)",,20.0,24.444595336914062,6.442049363362563,7.13220795295255,3.0,3.878656363480539,34.941417044186885,CLAHE tăng tương phản cục bộ; đối chiếu mức sáng và khả năng lộ nhiễu.
+Ảnh xám tương phản thấp,Kéo giãn histogram,,111.0,127.5,4.58257569495584,83.5778080593168,3.0,3.0,9.993326245603294,Dải mức xám hẹp được ánh xạ về gần toàn khoảng 0–255.
+Ảnh xám chiếu sáng không đều,"CLAHE (clip=2, tile=8)",,112.17510986328125,118.13658142089844,45.70086273097301,37.79230447165407,7.38900944711328,7.227299720099684,23.259950678548474,CLAHE cân bằng theo vùng; quan sát chi tiết cục bộ và vùng chuyển tiếp.
+Ảnh hai lớp phù hợp Otsu,Otsu Thresholding,38,79.75,63.75,72.31312121600062,110.41823898251593,0.8112781244591328,0.8112781244591328,15.805924945149242,Histogram có hai cụm; kiểm tra ngưỡng và vùng nhị phân tách được.
